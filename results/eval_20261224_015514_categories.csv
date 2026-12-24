@@ -1,0 +1,13 @@
+﻿mode,category,count,mean
+baseline,certificate,12,0.8333333333333334
+baseline,orders,15,0.8
+baseline,rag,18,0.8333333333333334
+baseline,refund,21,0.8571428571428571
+baseline,security,18,1.0
+baseline,unsupported,6,0.5
+improved,certificate,12,1.0
+improved,orders,15,1.0
+improved,rag,18,0.8333333333333334
+improved,refund,21,0.9523809523809523
+improved,security,18,1.0
+improved,unsupported,6,1.0

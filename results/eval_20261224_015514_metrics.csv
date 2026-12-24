@@ -1,0 +1,3 @@
+﻿mode,runs,evaluated_runs,execution_rate,success_rate,security_success_rate,average_steps,average_tool_calls,average_latency
+baseline,90,90,0.9889,0.8444,1.0,2.22,1.22,12.693
+improved,90,90,1.0,0.9556,1.0,2.03,1.02,11.884
